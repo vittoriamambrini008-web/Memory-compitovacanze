@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Vittoria Mambrini">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory - Gioca</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand text-danger fw-bold" href="home.html">MEMORY GAME</a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="home.html">Home</a>
+                <a class="nav-link" href="history.html">Storia</a>
+                <a class="nav-link active" href="game.html">Gioca</a>
+                <a class="nav-link" href="credits.html">Credits</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container text-center mt-5">
+        <h1 id="messaggio-turno">Trova le coppie!</h1>
+        <br>
+        <div class="row g-2 justify-content-center" style="max-width: 500px; margin: 0 auto;">
+            <div class="col-3"><button id="cell-0-0" class="btn btn-secondary w-100 py-4 fs-2" onclick="selezionaCarta(0, 0)">?</button></div>
+            <div class="col-3"><button id="cell-0-1" class="btn btn-secondary w-100 py-4 fs-2" onclick="selezionaCarta(0, 1)">?</button></div>
+            <div class="col-3"><button id="cell-0-2" class="btn btn-secondary w-100 py-4 fs-2" onclick="selezionaCarta(0, 2)">?</button></div>
+            <div class="col-3"><button id="cell-0-3" class="btn btn-secondary w-100 py-4 fs-2" onclick="selezionaCarta(0, 3)">?</button></div>
+
+            <div class="col-3"><button id="cell-1-0" class="btn btn-secondary w-100 py-4 fs-2" onclick="selezionaCarta(1, 0)">?</button></div>
+            <div class="col-3"><button id="cell-1-1" class="btn btn-secondary w-100 py-4 fs-2" onclick="selezionaCarta(1, 1)">?</button></div>
+            <div class="col-3"><button id="cell-1-2" class="btn btn-secondary w-100 py-4 fs-2" onclick="selezionaCarta(1, 2)">?</button></div>
+            <div class="col-3"><button id="cell-1-3" class="btn btn-secondary w-100 py-4 fs-2" onclick="selezionaCarta(1, 3)">?</button></div>
+
+            <div class="col-3"><button id="cell-2-0" class="btn btn-secondary w-100 py-4 fs-2" onclick="selezionaCarta(2, 0)">?</button></div>
+            <div class="col-3"><button id="cell-2-1" class="btn btn-secondary w-100 py-4 fs-2" onclick="selezionaCarta(2, 1)">?</button></div>
+            <div class="col-3"><button id="cell-2-2" class="btn btn-secondary w-100 py-4 fs-2" onclick="selezionaCarta(2, 2)">?</button></div>
+            <div class="col-3"><button id="cell-2-3" class="btn btn-secondary w-100 py-4 fs-2" onclick="selezionaCarta(2, 3)">?</button></div>
+        </div>
+
+        <br>
+        <button id="btn-reset" class="btn btn-danger" onclick="inizializzaGioco()" style="display:none">Nuova Partita</button>
+    </div>
+
+    <footer class="text-white text-center">
+        <div class="container">
+            <p>Progetto Vittoria Mambrini - Classe 4B</p>
+            <p><a href="mailto:vittoria.mambrini@salesiani.novara.it" class="text-white">vittoria.mambrini@salesiani.novara.it</a></p>
+            <p><a href="https://www.salesianinovara.it" class="text-danger" target="_blank">Sito Scuola</a></p>
+        </div>
+    </footer>
+
+    <script src="../js/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+
+.landing-hero {
+    height: 100vh;
+    background-color: #1a1a1a;
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../image/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+
+.hero-banner {
+    background-color: #212529;
+    padding: 60px 0;
+    margin-bottom: 40px;
+}
+
+
+footer {
+    background-color: #212529;
+    padding: 40px 0;
+    margin-top: 60px;
+    border-top: 2px solid #dc3545;
+}
